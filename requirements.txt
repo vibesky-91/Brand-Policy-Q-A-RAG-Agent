@@ -1,0 +1,20 @@
+# Direct dependencies only (see DECISIONS.md #3). Rebuild with:
+#   venv/bin/python -m pip install -r requirements.txt
+
+# Ingest: extract text from PDFs and web pages
+pymupdf==2.2
+trafilatura==2.4.0
+
+# Embed: text -> vectors; numpy for hand-written cosine similarity
+voyageai==0.6.0
+numpy==2.5.5
+
+# Store / retrieve: vector database
+supabase==2.34.1
+
+# Generate: answers that quote the source clause
+anthropic==2.17.0
+
+# Setup and UI
+python-dotenv==1.2.4
+streamlit==1.68.0
