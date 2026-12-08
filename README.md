@@ -126,8 +126,6 @@ src/
   check_golden.py       golden-set validator
   evaluate.py           recall@k for both chunkers
 sql/                    database setup, run in order (001 → 004)
-DECISIONS.md            every design decision, with the alternative rejected and why
-BACKLOG.md              deliberately parked work, with when to revisit it
 ```
 
 ---
@@ -182,8 +180,6 @@ Policy documents, the golden set and evaluation results live in `data/`, which i
 - **Conversation memory, clarifying questions and suggested follow-ups.**
 - **Answer-faithfulness grading.** Check the answer's wording against its own quotes (e.g. "full refund" vs "up to 100%").
 - **Server-side usage limits.** Per-visitor and global daily caps.
-
-The reasoning behind every design choice so far is recorded in [DECISIONS.md](DECISIONS.md).
 
 ---
 

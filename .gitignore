@@ -15,3 +15,7 @@ __pycache__/
 
 # Personal planning doc: stays private
 Policy Q&A Agent — Build Plan.pdf
+
+# Working notes: design decision log + parked work, kept local only
+DECISIONS.md
+BACKLOG.md
